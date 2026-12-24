@@ -57,18 +57,42 @@ main{
   width:100%;
   height:auto;
 }
-.brand-name{
-  min-width:0;
-  text-align:center;
-  font-family:Arial,sans-serif;
-  font-size:clamp(24px,7vw,70px);
-  font-weight:900;
-  font-style:italic;
-  line-height:1.05;
-  margin:0;
+@font-face {
+  font-family: "KFC Brush";
+  src: url("https://fonts.gstatic.com/s/kaushanscript/v19/vm8vdRfvXFLG3OLnsO15WYS5DG74wNJVMJ8b.woff2") format("woff2");
+  font-display: swap;
 }
+
+.brand-name{
+  min-width: 0;
+  text-align: center;
+  font-family: "KFC Brush", cursive;
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 0;
+}
+
 .brand-name span{
-  display:block;
+  display: block;
+  white-space: nowrap;
+}
+
+.brand-name span:nth-child(1){
+  font-size: clamp(22px, 8vw, 76px);
+  color: #a51b32;
+}
+
+.brand-name span:nth-child(2){
+  font-size: clamp(36px, 13vw, 120px);
+  color: #d52b20;
+  background: linear-gradient(150deg, #a51b32, #f47724);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-name span:nth-child(3){
+  font-size: clamp(28px, 10vw, 94px);
+  color: #ed7825;
 }
 .intro{
   margin:10px 0 16px;
