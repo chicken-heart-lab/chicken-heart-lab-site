@@ -70,10 +70,24 @@ main {
 .brand-name {
   min-width: 0;
   text-align: center;
-  font-size: clamp(24px, 8vw, 76px);
+  font-size: clamp(24px, 13.5vw, 124px);
   font-weight: 900;
-  line-height: 1.1;
+  color: #b09a70;
+  white-space: nowrap;
   margin: 0;
+}
+
+.brand-name span {
+  display: block;
+  line-height: 1.65;
+  transform: scaleY(1.65);
+}
+
+.brand-name small {
+  display: block;
+  font-size: 0.375em;
+  line-height: 2.3;
+  transform: scaleY(2.3);
 }
 
 .intro {
@@ -146,9 +160,11 @@ main {
 
   <div class="brand-mark">
     <img src="FD9D3F1B-AB21-4226-92CD-F2EA6AA62D03.jpeg" alt="鶏心LAB">
-    <h1 class="brand-name">鶏心LAB</h1>
-  </div>
-
+<h1 class="brand-name">
+  <span>鶏心LAB</span>
+  <small>本気で遊ぶ大人の研究所</small>
+</h1>
+</div>
   <p class="intro">
     研究所そのものまでグッズにする。<br>
     鶏心LABの実験室から生まれた備品と記念品です。🐔
